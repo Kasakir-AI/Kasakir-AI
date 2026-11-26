@@ -10,7 +10,7 @@ I make small, careful tools for macOS and Windows. They're free, open source, an
 | [Marmot](https://github.com/Kasakir-AI/Marmot) | A Mac cleaner that shows you everything before it removes anything. |
 | [Update Workbench](https://github.com/Kasakir-AI/UpdateWorkbench) | Finds and installs updates for your Mac apps from Homebrew, the App Store, Sparkle, Electron, and GitHub. |
 | [Packrat](https://github.com/Kasakir-AI/Packrat) | Finds, downloads, and organizes pictures and videos from image boards, on Windows and Mac. |
-| [agent-sync](https://github.com/Kasakir-AI/agent-sync) | Keeps Claude Code, Codex, and Cursor setups in step. |
+| [agent-sync](https://github.com/Kasakir-AI/agent-sync) | Keeps AI coding agents in step: Claude Code, Codex, Cursor, Gemini CLI and Antigravity. |
 
 The Mac apps install with Homebrew from [kasakir-ai/tap](https://github.com/Kasakir-AI/homebrew-tap).
 
