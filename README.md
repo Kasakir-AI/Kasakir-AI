@@ -1,18 +1,20 @@
 # Hi, I'm Kasakir
 
-I make small, careful tools for macOS and Windows. They're free, open source, and keep your data on your computer.
+I make small, careful tools for the Mac, Windows and Linux. They're free, open source under the MIT license, and
+keep your data on your computer.
 
 ## Projects
 
-| Project | What it does |
-| --- | --- |
-| [Aster](https://github.com/Kasakir-AI/Aster) | A Markdown editor for macOS with Finder Quick Look previews. Also coming to the Mac App Store. |
-| [Marmot](https://github.com/Kasakir-AI/Marmot) | A Mac cleaner that shows you everything before it removes anything. |
-| [Update Workbench](https://github.com/Kasakir-AI/UpdateWorkbench) | Finds and installs updates for your Mac apps from Homebrew, the App Store, Sparkle, Electron, and GitHub. |
-| [Packrat](https://github.com/Kasakir-AI/Packrat) | Finds, downloads, and organizes pictures and videos from image boards, on Windows and Mac. |
-| [agent-sync](https://github.com/Kasakir-AI/agent-sync) | Keeps AI coding agents in step: Claude Code, Codex, Cursor, Gemini CLI and Antigravity. |
+| Project | What it does | Runs on |
+| --- | --- | --- |
+| [Aster](https://github.com/Kasakir-AI/Aster) | A Markdown editor with Finder Quick Look previews. Also coming to the Mac App Store. | macOS 14+ |
+| [Marmot](https://github.com/Kasakir-AI/Marmot) | A Mac cleaner that shows you everything before it removes anything. | macOS 26+, Apple silicon |
+| [Update Workbench](https://github.com/Kasakir-AI/UpdateWorkbench) | Finds and installs updates for your Mac apps from Homebrew, the App Store, Sparkle, Electron, and GitHub. | macOS 14+, Apple silicon |
+| [Packrat](https://github.com/Kasakir-AI/Packrat) | Finds, downloads, and organizes pictures and videos from image boards. | Windows 10 and 11, macOS 14.4+ on Apple silicon, and anywhere with Python 3.11 to 3.14 |
+| [agent-sync](https://github.com/Kasakir-AI/agent-sync) | Keeps AI coding agents in step: Claude Code, Codex, Cursor, Gemini CLI and Antigravity. It also suggests skills that fit your project. | macOS and Linux |
+| [agent-sync-skills](https://github.com/Kasakir-AI/agent-sync-skills) | Skills for AI coding agents, installable with agent-sync or the `skills` CLI. | Any agent that loads skills |
 
-The Mac apps install with Homebrew from [kasakir-ai/tap](https://github.com/Kasakir-AI/homebrew-tap).
+The Mac apps and agent-sync install with Homebrew from [kasakir-ai/tap](https://github.com/Kasakir-AI/homebrew-tap).
 
 ## Support my work
 
