@@ -1,6 +1,6 @@
 # Hi, I'm Kasakir
 
-I make small, careful tools for the Mac, Windows and Linux. They're free, open source under the MIT license, and
+I make small, careful tools for MacOS, Windows machines, and Linux. They're free, open source under the MIT license, and
 keep your data on your computer.
 
 ## Projects
