@@ -18,6 +18,7 @@ keep your data on your computer.
 | [Packrat](https://github.com/Kasakir-AI/Packrat) | Finds, downloads, and organizes pictures and videos from image boards. | Windows 10 and 11, macOS 14.4+ on Apple silicon, and anywhere with Python 3.11 to 3.14 |
 | [agent-sync](https://github.com/Kasakir-AI/agent-sync) | Keeps AI coding agents in step: Claude Code, Codex, Cursor, Grok Build, Gemini CLI, Antigravity and GitHub Copilot CLI. It also suggests skills that fit your project. | macOS, Linux, and Windows 10 and 11 |
 | [agent-sync-skills](https://github.com/Kasakir-AI/agent-sync-skills) | Skills for AI coding agents, installable with agent-sync or the `skills` CLI. | Any agent that loads skills |
+| [F-List BBCode Studio](https://flist-bbcode.kasakir.dev) | Writes F-List BBCode with a live preview and rainbow text. [Source](https://github.com/Kasakir-AI/flist-bbcode). | Any web browser |
 
 The Mac apps and agent-sync install with Homebrew from [kasakir-ai/tap](https://github.com/Kasakir-AI/homebrew-tap).
 
